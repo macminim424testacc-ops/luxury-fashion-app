@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Fashion Trends 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #faf9f6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .brand-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold tracking-tight text-black">LUXE <span class="font-light italic">Trend</span></h1>
+            <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-semibold">
+                <a href="#new-arrivals" class="hover:text-gold-600">New Arrivals</a>
+                <a href="#youtube" class="hover:text-gold-600">Fashion TV</a>
+                <a href="#trends" class="hover:text-gold-600">2026 Trends</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <i class="fa-solid fa-magnifying-glass cursor-pointer"></i>
+                <i class="fa-solid fa-heart cursor-pointer"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-[60vh] bg-black text-white flex items-center overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center opacity-70" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop');"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl md:text-7xl font-bold mb-4">Spring/Summer 2026</h2>
+            <p class="text-xl md:text-2xl font-light mb-8 max-w-2xl">Discover the new standard of elegance. Curated luxury arrivals and trend insights for the modern woman.</p>
+            <a href="#new-arrivals" class="bg-white text-black px-8 py-3 uppercase tracking-widest text-sm font-bold hover:bg-gray-200 transition">Explore Collections</a>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16" id="new-arrivals">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-2">New Luxury Arrivals</h2>
+                <p class="text-gray-500">The latest releases from the world's premier fashion houses.</p>
+            </div>
+            <div class="flex space-x-2">
+                <button class="px-4 py-2 border border-black text-xs font-bold uppercase hover:bg-black hover:text-white transition">Filter</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product 1: Chanel -->
+            <div class="brand-card group cursor-pointer">
+                <div class="aspect-[3/4] bg-gray-100 mb-4 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&auto=format&fit=crop" alt="Chanel" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-4 left-4 bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-tighter">New In</span>
+                </div>
+                <h3 class="text-lg font-bold">Chanel</h3>
+                <p class="text-sm text-gray-600 mb-2">Heritage Tweed Blazer - Spring 2026</p>
+                <p class="font-semibold">$5,200</p>
+            </div>
+
+            <!-- Product 2: Louis Vuitton -->
+            <div class="brand-card group cursor-pointer">
+                <div class="aspect-[3/4] bg-gray-100 mb-4 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500&auto=format&fit=crop" alt="LV" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Louis Vuitton</h3>
+                <p class="text-sm text-gray-600 mb-2">Monogram Horizon Tote</p>
+                <p class="font-semibold">$3,850</p>
+            </div>
+
+            <!-- Product 3: Bottega Veneta -->
+            <div class="brand-card group cursor-pointer">
+                <div class="aspect-[3/4] bg-gray-100 mb-4 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&auto=format&fit=crop" alt="Bottega" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Bottega Veneta</h3>
+                <p class="text-sm text-gray-600 mb-2">Intrecciato Kalimero Bucket Bag</p>
+                <p class="font-semibold">$4,500</p>
+            </div>
+
+            <!-- Product 4: Dior -->
+            <div class="brand-card group cursor-pointer">
+                <div class="aspect-[3/4] bg-gray-100 mb-4 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1539109132314-d49c02d82267?w=500&auto=format&fit=crop" alt="Dior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Dior</h3>
+                <p class="text-sm text-gray-600 mb-2">Lady Dior My ABCDIOR Bag</p>
+                <p class="font-semibold">$6,100</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- YouTube Section -->
+    <section class="bg-stone-900 text-white py-20" id="youtube">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 text-center">
+                <h2 class="text-4xl font-bold mb-4">Fashion Insider TV</h2>
+                <p class="text-stone-400">Exclusive runway coverage and expert styling guides.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Channel 1 -->
+                <div class="bg-stone-800 rounded-lg overflow-hidden border border-stone-700">
+                    <div class="aspect-video bg-stone-700 relative">
+                        <img src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=500&auto=format&fit=crop" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fa-brands fa-youtube text-5xl text-red-600"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Vogue Runway</h3>
+                        <p class="text-sm text-stone-400 mb-4">The definitive source for 2026 fashion week coverage and designer interviews.</p>
+                        <a href="https://www.youtube.com/@vogue" target="_blank" class="inline-block border-b border-white pb-1 text-xs font-bold uppercase tracking-widest">Watch Channel</a>
+                    </div>
+                </div>
+
+                <!-- Channel 2 -->
+                <div class="bg-stone-800 rounded-lg overflow-hidden border border-stone-700">
+                    <div class="aspect-video bg-stone-700 relative">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=500&auto=format&fit=crop" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fa-brands fa-youtube text-5xl text-red-600"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Loïc Prigent</h3>
+                        <p class="text-sm text-stone-400 mb-4">Deep dives into luxury ateliers and the reality of high-fashion production.</p>
+                        <a href="https://www.youtube.com/@loicprigent" target="_blank" class="inline-block border-b border-white pb-1 text-xs font-bold uppercase tracking-widest">Watch Channel</a>
+                    </div>
+                </div>
+
+                <!-- Channel 3 -->
+                <div class="bg-stone-800 rounded-lg overflow-hidden border border-stone-700">
+                    <div class="aspect-video bg-stone-700 relative">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&auto=format&fit=crop" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fa-brands fa-youtube text-5xl text-red-600"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">HauteLeMode</h3>
+                        <p class="text-sm text-stone-400 mb-4">Witty, sharp critiques of the latest runway shows and celebrity style.</p>
+                        <a href="https://www.youtube.com/@HauteLeMode" target="_blank" class="inline-block border-b border-white pb-1 text-xs font-bold uppercase tracking-widest">Watch Channel</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-2xl font-bold mb-4 italic">LUXE Trend</h2>
+            <p class="text-gray-500 text-sm mb-8">Your automated luxury fashion aggregator.</p>
+            <div class="flex justify-center space-x-6 text-gray-400">
+                <i class="fa-brands fa-instagram text-xl cursor-pointer"></i>
+                <i class="fa-brands fa-pinterest text-xl cursor-pointer"></i>
+                <i class="fa-brands fa-tiktok text-xl cursor-pointer"></i>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
